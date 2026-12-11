@@ -18,10 +18,11 @@ You can also find my publications on [Google Scholar](https://scholar.google.com
       <strong>Zoey Zhiyuan Dong</strong>, Hao-Jui Kuan, and Nicolás Yunes
     </div>
     <div style="margin-bottom: 0.35em;">
-      <i>Preprint (2026)</i>
+      <i>Physical Review D</i> <strong>114</strong>, 123030 (2026)
     </div>
     <div>
-      <a href="https://arxiv.org/abs/2609.33002">arXiv</a>
+      <a href="https://arxiv.org/abs/2609.33002">arXiv</a> ·
+      <a href="https://journals.aps.org/prd/abstract/10.1103/r5vk-95v6">Journal</a>
     </div>
   </div>
 </div>
